@@ -1,0 +1,238 @@
+:root {
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  line-height: 1.45;
+  color: #e6edf7;
+  background: radial-gradient(circle at 10% 10%, #163970, #081325 50%, #050a16);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid rgba(146, 190, 255, 0.2);
+  background: rgba(2, 8, 22, 0.82);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+}
+
+.brand {
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.external-links {
+  display: flex;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.external-links a {
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  text-decoration: none;
+  border: 1px solid rgba(146, 190, 255, 0.3);
+}
+
+.content-grid {
+  margin-top: 1rem;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 230px minmax(0, 1fr);
+}
+
+.side-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  background: rgba(7, 16, 36, 0.75);
+  border: 1px solid rgba(146, 190, 255, 0.15);
+  border-radius: 16px;
+  padding: 0.8rem;
+}
+
+.side-link {
+  border-radius: 10px;
+  padding: 0.6rem 0.8rem;
+  text-decoration: none;
+  color: #bdd8ff;
+}
+
+.side-link:hover,
+.side-link.active {
+  background: linear-gradient(135deg, rgba(72, 118, 255, 0.35), rgba(46, 188, 157, 0.25));
+  color: #ffffff;
+}
+
+.page-panel {
+  border: 1px solid rgba(146, 190, 255, 0.2);
+  background: rgba(6, 14, 32, 0.82);
+  border-radius: 16px;
+  padding: 1.2rem;
+}
+
+.stack {
+  display: grid;
+  gap: 1rem;
+}
+
+.hero {
+  border: 1px solid rgba(146, 190, 255, 0.2);
+  border-radius: 16px;
+  padding: 1rem;
+  background: linear-gradient(145deg, rgba(20, 43, 90, 0.45), rgba(6, 17, 39, 0.8));
+}
+
+.hero h1 {
+  margin-top: 0;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.btn,
+button {
+  border: 1px solid rgba(146, 190, 255, 0.35);
+  background: rgba(49, 122, 255, 0.25);
+  color: #f7faff;
+  border-radius: 10px;
+  padding: 0.45rem 0.8rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn.ghost {
+  background: transparent;
+}
+
+.btn.danger {
+  background: rgba(190, 36, 68, 0.4);
+}
+
+.surface {
+  padding: 1rem;
+  border: 1px solid rgba(146, 190, 255, 0.15);
+  border-radius: 14px;
+  background: rgba(4, 12, 27, 0.78);
+}
+
+.code-block {
+  margin: 0.75rem 0;
+  padding: 0.8rem;
+  border-radius: 12px;
+  background: #02050d;
+  overflow-x: auto;
+}
+
+.card-grid {
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.stat-card {
+  border-radius: 12px;
+  border: 1px solid rgba(146, 190, 255, 0.2);
+  background: rgba(3, 10, 23, 0.86);
+  padding: 0.8rem;
+}
+
+.stat-card p {
+  margin: 0 0 0.4rem;
+  color: #9fc2f8;
+}
+
+.stat-card strong {
+  font-size: 1.4rem;
+}
+
+.form-grid {
+  display: grid;
+  gap: 0.65rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.form-grid .full {
+  grid-column: 1 / -1;
+}
+
+input,
+select {
+  width: 100%;
+  border: 1px solid rgba(146, 190, 255, 0.3);
+  border-radius: 10px;
+  padding: 0.5rem 0.6rem;
+  background: rgba(1, 10, 22, 0.75);
+  color: #f7faff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border-bottom: 1px solid rgba(146, 190, 255, 0.22);
+  padding: 0.55rem 0.35rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.chip {
+  border-radius: 999px;
+  border: 1px solid rgba(146, 190, 255, 0.35);
+  padding: 0.3rem 0.7rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card-grid,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
